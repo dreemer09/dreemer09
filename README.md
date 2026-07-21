@@ -12,8 +12,6 @@
 
 </div>
 
-- 🌱 I’m currently exploring and learning GD Script & C++ for Godot
-
 - 📫 Contact me thru: corpuz.markjustine.214@gmail.com
 
 <div align="center">
